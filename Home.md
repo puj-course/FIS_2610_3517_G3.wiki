@@ -1,6 +1,6 @@
 # Scholar.ly
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/328c4ecd-ffa4-4f09-a3ba-538dd0a86a3c" />
-# Idea del Proyecto
+## Idea del Proyecto
 EntregaYa es un software desarrollado por scholar.ly, con el fin de controlar la gestion y seguimiento de trabajos grupales academicos.
 ## Nombre del proyecto
 EntregaYa – Nombre efectivo que representa la entrega individual y oportuna de las tareas por parte de cada integrante del grupo. Estas entregas se integran de manera progresiva hasta completar el proyecto grupal.
