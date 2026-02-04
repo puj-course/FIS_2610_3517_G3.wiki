@@ -1,1 +1,1 @@
-Welcome to the FIS_2610_3517_G3 wiki!
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/328c4ecd-ffa4-4f09-a3ba-538dd0a86a3c" />
