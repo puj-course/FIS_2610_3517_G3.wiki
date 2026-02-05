@@ -6,12 +6,6 @@ EntregaYa es un software desarrollado por scholar.ly, con el fin de controlar la
 ## Nombre del proyecto
 EntregaYa – Nombre efectivo que representa la entrega individual y oportuna de las tareas por parte de cada integrante del grupo. Estas entregas se integran de manera progresiva hasta completar el proyecto grupal.
 
-
----
-
-## Contexto y problemática
-
-
 ---
 
 ## Problema identificado
@@ -20,28 +14,20 @@ Los estudiantes universitarios carecen de una herramienta centralizada que les p
 
 ---
 
-## Propuesta de valor
-
-
----
+## EntregaYa
+EntregaYa es una propuesta de aplicación para la gestión de trabajo colaborativo diseñada con el fin de organizar, coordinar y dar seguimiento a tareas realizadas en equipo de forma simple y eficiente. Permite dividir responsabilidades, asignar fechas de entrega y visualizar el avance tanto individual como grupal, asegurando que todas las partes del trabajo mantengan coherencia dentro de un mismo proyecto.
 
 ## Público objetivo
 
-- Estudiantes universitarios que constan de dificultades a la hora de los trabajos grupales.
-- Diversos grupos academicos que necesitan organizacion para entregar proyectos.
+- Estudiantes universitarios que constan de dificultades en trabajos grupales.
+- Diversos grupos académicos que necesitan organización para la entrega de proyectos.
 - Docentes que buscan impulsar el trabajo en equipo para sus estudiantes.
-
----
-
-## Enfoque general de la solución
-
-
 ---
 
 ## Integrantes del grupo y roles preliminares
 
 - Juan José Arbeláez –
-- Esteban Chaustre – 
-- Alejandro Martinez – 
+- Esteban Chaustre – Desarrollador y QA Tester
+- Alejandro Martínez – 
 - Daniel Barreto – 
-- Andres Castrillo - 
+- Andrés Castrillo - 
