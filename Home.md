@@ -1,8 +1,12 @@
 # NoraFit
 
 ***
-# Nombre del startup(Grupo Health)
-Grupo Health es una startup enfocada en el desarrollo de soluciones tecnológicas para el sector fitness, orientadas a mejorar la forma en que las personas planifican y siguen sus entrenamientos dentro del gimnasio. Su propósito es reducir la desorganización, la improvisación y la falta de claridad que muchos usuarios experimentan al momento de entrenar, especialmente cuando no cuentan con una guía constante.
+# ℹ️ Project Information
+**NoraFit **is a mobile application designed to help users track and organize their gym routines in a simple and efficient way. The app allows users to register exercises, weights, repetitions, and rest times, enabling long-term progress tracking without subscriptions or paid features.
+
+NoraFit is completely free and focuses on being lightweight, intuitive, and distraction-free, offering only the essential tools needed to manage workouts effectively.
+
+For more detailed information about the project idea, vision, and core features, please refer to the project Wiki.
 
 ***
 # Equipo de Desarrollo 
