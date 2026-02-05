@@ -9,11 +9,11 @@ NoraFit is completely free and focuses on being lightweight, intuitive, and dist
 For more detailed information about the project idea, vision, and core features, please refer to the project Wiki.
 
 ***
-# Equipo de Desarrollo 
-Desarrollador Backend: Santiago Álvarez y Santiago Bautista
-Desarrollador Frontend: Juan José Mendoza
-Gestión y Base de Datos: Juan Pablo Peña
-Bases de Datos: Santiago Martínez
+# 🚀 Development Team
+* Management & Database: Juan Pablo Peña
+* Databases: Santiago Martínez
+* Backend Developers: Santiago Álvarez, Santiago Bautista
+* Frontend Developer: Juan José Mendoza
 
 
 ***
