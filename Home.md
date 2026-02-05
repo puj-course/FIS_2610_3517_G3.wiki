@@ -1,7 +1,5 @@
 # NoraFit
 ***
-# ⭕Startup (Grupo Health)
-***
 # ℹ️ Project Information
 **Norafit** is a mobile application designed to help users track and organize their gym routines in a simple and efficient way. The app allows users to register exercises, weights, repetitions, and rest times, enabling long-term progress tracking without subscriptions or paid features.
 
