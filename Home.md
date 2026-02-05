@@ -53,6 +53,14 @@ If no routine is selected, the app suggests creating or selecting one.
 * Progress trends per exercise
 * Workout session history
 
+# 📑 Focus project
+* Centralized workout tracking to help users monitor their gym routines in one place.
+* Personalized routine planning for strength, cardio, and calisthenics training.
+* Progress analytics and statistics to keep users motivated and consistent.
+* Accessible fitness guidance without the high cost of personal trainers.
+* Wide variety of training modes, including HIIT and structured cardio tracking.
+* User-friendly mobile experience focused on simplicity and daily use.
+
 
 # 🚀 Development Team
 * Management & Database: Juan Pablo Peña
