@@ -70,6 +70,12 @@ If no routine is selected, the app suggests creating or selecting one.
 * Solution designed to be functional, intuitive, and technically feasible using modern mobile development tools.
 * Evolutive project that can adapt and improve throughout the course based on feedback and new requirements.
 
+#⚙️Development
+The technologies designed to use in this projects are:
+* Frontend: flutter, (UX/UI Movil apps).
+* Backend: Java, (POO).
+* Framework backend: Springboot.
+
 # 🚀 Development Team
 * Management & Database: Juan Pablo Peña
 * Databases: Santiago Martínez
