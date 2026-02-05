@@ -2,7 +2,7 @@
 
 ***
 # ℹ️ Project Information
-**NoraFit **is a mobile application designed to help users track and organize their gym routines in a simple and efficient way. The app allows users to register exercises, weights, repetitions, and rest times, enabling long-term progress tracking without subscriptions or paid features.
+**NoraFit ** is a mobile application designed to help users track and organize their gym routines in a simple and efficient way. The app allows users to register exercises, weights, repetitions, and rest times, enabling long-term progress tracking without subscriptions or paid features.
 
 NoraFit is completely free and focuses on being lightweight, intuitive, and distraction-free, offering only the essential tools needed to manage workouts effectively.
 
