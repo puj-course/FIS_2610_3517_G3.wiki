@@ -10,3 +10,7 @@ Nora Health es una startup enfocada en el desarrollo de soluciones tecnológicas
 
 ***
 # Problema a solucionar
+
+
+***
+# Propuesta de solución
