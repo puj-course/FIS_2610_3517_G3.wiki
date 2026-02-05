@@ -61,6 +61,11 @@ If no routine is selected, the app suggests creating or selecting one.
 * Wide variety of training modes, including HIIT and structured cardio tracking.
 * User-friendly mobile experience focused on simplicity and daily use.
 
+# 🧭 Project Approach
+* Initiative based on a real need to track gym workouts in a simple and accessible way.
+* Strong consistency between the identified problem, the proposed solution, and the value delivered to users.
+* Solution designed to be functional, intuitive, and technically feasible using modern mobile development tools.
+* Evolutive project that can adapt and improve throughout the course based on feedback and new requirements.
 
 # 🚀 Development Team
 * Management & Database: Juan Pablo Peña
