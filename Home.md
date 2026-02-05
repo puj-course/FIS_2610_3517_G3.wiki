@@ -1,7 +1,5 @@
 # Scholar.ly
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/328c4ecd-ffa4-4f09-a3ba-538dd0a86a3c" />
----
-
 ## Problema identificado
 
 Los estudiantes universitarios carecen de una herramienta centralizada que les permita organizar, asignar y dar seguimiento a las tareas de los trabajos en grupo, lo que genera descoordinación, conflictos internos y resultados académicos deficientes.
