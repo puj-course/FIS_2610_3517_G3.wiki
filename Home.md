@@ -14,3 +14,4 @@ Grupo Health es una startup enfocada en el desarrollo de soluciones tecnológica
 
 ***
 # Propuesta de solución
+Norafit ayuda a los usuarios en la planificación, creación y análisis de sus entrenamientos de manera sencilla. los beneficios son la diversidad de rutinas de fuerza, cardio y calistenia, junto con la capacidad de mantener la motivación de los usuarios mediante estadísticas claras que muestran su progreso. Su principal diferenciador es la amplia variedad de ejercicios que ofrece, además de que permite un seguimiento más preciso en entrenamientos de cardio siendo gratuita.
