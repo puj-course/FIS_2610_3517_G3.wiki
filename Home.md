@@ -70,6 +70,6 @@ If no routine is selected, the app suggests creating or selecting one.
 # 🚀 Development Team
 * Management & Database: Juan Pablo Peña
 * Databases: Santiago Martínez
-* Backend Developers: Santiago Álvarez, Santiago Bautista
+* Backend Developers: Santiag Álvarez, Santiago Bautista
 * Frontend Developer: Juan José Mendoza
 
