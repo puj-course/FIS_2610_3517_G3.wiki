@@ -27,3 +27,10 @@
 * Alcance
 * Problema que se busca resolver
 * Stakeholders
+---
+**2. Gestión de requerimientos**
+**2.1 Casos de Uso / Historias de Usuario**
+* Actores
+* Descripción
+* Reglas de negocio
+* Criterios de aceptación
