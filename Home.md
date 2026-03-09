@@ -30,6 +30,7 @@
 ---
 **2. Gestion de requerimientos**
 ---
+**2.1 Casos de Uso / Historias de Usuario**
 * Actores
 * Descripción
 * Reglas de negocio
