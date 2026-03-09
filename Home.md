@@ -71,6 +71,7 @@
 * Diagrama de comunicación(EBC)
 ---
 **6. DevOps y Automatización**
+---
 * Descripción de pipelines CI/CD
 * Integración continua
 * Despliegue en Docker
@@ -78,6 +79,7 @@
 * Automatización de pruebas
 ---
 **7. Métricas de calidad**
+---
 * Resultados SonarQube
 * Cobertura de pruebas
 * Estado del proyecto por sprint
