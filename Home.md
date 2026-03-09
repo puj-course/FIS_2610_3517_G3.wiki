@@ -35,4 +35,34 @@
 * Descripción
 * Reglas de negocio
 * Criterios de aceptación
+---
+**3. Arquitectura y Diseño**
+---
+* Estilo arquitectónico
+* Justificación
+* Patrones de diseño utilizados
+* Separacion de capas
+---
+**Componentes y Tecnologías**
+---
+**4.1 Frontend**
+* Tecnología utilizada
+* Responsabilidades
+
+**4.2 Backend**
+* Servicios
+* Controladores
+* Lógica de negocio
+
+**4.3 Bases de datos**
+* Motor de BD
+* Modelo de Datos
+* Relaciones
+
+**4.4 Atomatización**
+* GitHub Actions
+* SonarQube
+* Docker
+
+
 
