@@ -3,7 +3,7 @@
 <img width="336" height="378" alt="Nora" src="https://github.com/user-attachments/assets/d180eae3-f113-46a5-9491-85e58f078ab5" />
 
 ***
-Índice de Contenidos
+**Índice de Contenidos**
 ---
 1. Visión General del Proyecto
 
@@ -20,7 +20,6 @@
 7. DevOps y Automatización
 
 8. Métricas de Calidad
----
 ***
-1. Visión general del proyecto
+**1. Visión general del proyecto**
 ---
