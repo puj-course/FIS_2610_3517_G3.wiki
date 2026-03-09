@@ -23,3 +23,7 @@
 ***
 **1. Visión general del proyecto**
 ---
+* Objetivo del sistema
+* Alcance
+* Problema que se busca resolver
+* Stakeholders
