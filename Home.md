@@ -57,7 +57,7 @@
 * Modelo de Datos
 * Relaciones
 
-**4.4 Atomatización**
+**4.4 Automatización**
 * GitHub Actions
 * SonarQube
 * Docker
