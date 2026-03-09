@@ -43,7 +43,7 @@
 * Patrones de diseño utilizados
 * Separacion de capas
 ---
-**Componentes y Tecnologías**
+**4. Componentes y Tecnologías**
 ---
 **4.1 Frontend**
 * Tecnología utilizada
