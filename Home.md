@@ -15,12 +15,10 @@
 
 5. Diagramas del Sistema
 
-6. Modelo de Inteligencia Artificial
+6. DevOps y Automatización
 
-7. DevOps y Automatización
-
-8. Métricas de Calidad
-***
+7. Métricas de Calidad
+---
 **1. Visión general del proyecto**
 ---
 * Objetivo del sistema
