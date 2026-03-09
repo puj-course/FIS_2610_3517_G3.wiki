@@ -28,11 +28,10 @@
 * Problema que se busca resolver
 * Stakeholders
 ---
-**2. Gestión de requwrimientos**
-
-**2.1 Casos de Uso / Historias de Usuario**
-
+**2. Gestion de requerimientos**
+---
 * Actores
 * Descripción
 * Reglas de negocio
 * Criterios de aceptación
+
