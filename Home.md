@@ -63,6 +63,28 @@
 * GitHub Actions
 * SonarQube
 * Docker
+---
+**5. Diagramas del Sistema**
+---
+* Diagrmaa de clases
+* Diagrama de bases de datos
+* Diagrama de componentes
+* Diagrama de despliegue
+* Diagrama de comunicación(EBC)
+---
+**6. DevOps y Automatización**
+* Descripción de pipelines CI/CD
+* Integración continua
+* Despliegue en Docker
+* Gestión de entornos
+* Automatización de pruebas
+---
+**7. Métricas de calidad**
+* Resultados SonarQube
+* Cobertura de pruebas
+* Estado del proyecto por sprint
+
+
 
 
 
